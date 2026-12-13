@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+dist2/
+*.spec
+*.zip
+output/
+config.ini
+.env
+pronunciation.json

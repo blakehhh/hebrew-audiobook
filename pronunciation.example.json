@@ -1,0 +1,4 @@
+{
+  "_comment": "Copy to pronunciation.json next to hebrew-audio.exe to fix any Hebrew words/names the voice mispronounces. Keys are matched in the Hebrew text before TTS only (the .txt transcript stays clean).",
+  "דוגמה": "דוּגְמָה"
+}
